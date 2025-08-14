@@ -42,11 +42,11 @@ CREATE TABLE contatos (
 Crie um arquivo .env na raiz do projeto com as seguintes variáveis:
 
 env
-SUPABASE_URL=https://seuprojeto.supabase.co
-SUPABASE_KEY=sua_chave_publica
-ZAPI_INSTANCE_ID=seu_instance_id
-ZAPI_TOKEN=seu_token 
-(essas informações se encontram dentro do arquivo ".env")
+- SUPABASE_URL=https://seuprojeto.supabase.co
+- SUPABASE_KEY=sua_chave_publica
+- ZAPI_INSTANCE_ID=seu_instance_id
+- ZAPI_TOKEN=seu_token 
+- (essas informações se encontram dentro do arquivo ".env")
 
 
 
